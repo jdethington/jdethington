@@ -17,7 +17,7 @@ Started on an Arduino Uno R3 with a capacitive soil moisture sensor, a 1-channel
 - [Home Climate version 1](https://github.com/jdethington/home-climate-esp32) — the first ESP32 system that led to v2.
 
 ## Completed technical courses
-Introduction to Programming, Programming with Functions, Programming with Classes, Programming with Data Structures, Introduction to Databases, PC Hardware Technician, Web Fundamentals, Dynamic Web Fundamentals, Web Frontend Development I and II, Web Backend Development, Web Services, and Web Full-Stack Development.
+Introduction to Programming, Programming with Functions, Programming with Classes, Programming with Data Structures, Introduction to Databases, PC Hardware Technician, Web Fundamentals, Dynamic Web Fundamentals, Web Frontend Development I and II, Web Backend Development, Web Services, Web Full-Stack Development, and Software Testing.
 
 ## Skills
 C++, Python, TypeScript, JavaScript, C#/.NET (coursework), SQL, HTML/CSS, VBA; ESP32, ESP-NOW, MQTT, Arduino, React, Next.js, Node.js/Express, REST APIs, MongoDB, PostgreSQL, SQLite, Vitest, automated testing, Git/GitHub, Excel automation. Conversational Spanish.
